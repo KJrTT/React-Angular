@@ -1,0 +1,21 @@
+<div class="history-container">
+    <h2>История вычислений</h2>
+    
+    @if (history.length > 0) {
+      <ul class="history-list">
+        @for (item of history; track item.id) {
+          <li>
+            <span class="expr">{{ item.expression }}</span>
+            <span class="res">= {{ item.result }}</span>
+          </li>
+        }
+      </ul>
+    } @else {
+      <p class="empty">История пуста</p>
+    }
+  
+    <div class="actions">
+      <button (click)="clear()" class="clear-btn">Очистить историю</button>
+      <a routerLink="/calc" class="back-link">← Назад к калькулятору</a>
+    </div>
+  </div>
