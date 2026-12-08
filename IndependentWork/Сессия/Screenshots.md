@@ -1,4 +1,12 @@
 <div align="center" >
+  <img width="735" height="1148" alt="image" src="https://github.com/user-attachments/assets/cd4b9c13-b6df-4d89-becb-75b0e7f6d854" />
+</div>
+<h3 align="center">Структура приложения</h3>
+
+<hr>
+<p align="center">&nbsp;</p>
+
+<div align="center" >
   <img width="533" height="612" alt="image" src="https://github.com/user-attachments/assets/a8ccc606-4f2f-44e5-82fc-07f4c40304b1" />
 </div>
 <h3 align="center">Калькулятор</h3>
